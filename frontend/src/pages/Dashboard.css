@@ -1,0 +1,87 @@
+/* Page Container */
+.container {
+  padding: 20px;
+  background-color: #f4f6f8;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.heading {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* Cards Container */
+.cardContainer {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Individual Card */
+.card {
+  flex: 1;
+  min-width: 220px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Card Hover Effect */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* Card Title */
+.cardTitle {
+  font-size: 16px;
+  color: #7f8c8d;
+  margin-bottom: 10px;
+}
+
+/* Card Value */
+.cardValue {
+  font-size: 26px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+/* Section */
+.section {
+  margin-top: 30px;
+}
+
+/* Section Title */
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #34495e;
+}
+
+/* List Item */
+.listItem {
+  background-color: #ffffff;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  border: 1px solid #ddd;
+  transition: background 0.2s;
+}
+
+/* Hover on List */
+.listItem:hover {
+  background-color: #f1f1f1;
+}
+
+/* Loading Text */
+.loading {
+  font-size: 18px;
+  color: #555;
+}
